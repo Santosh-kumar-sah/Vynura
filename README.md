@@ -219,6 +219,3 @@ VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
 
 
 
-<div align="center">
-  <sub>Crafted with stillness and care for your mind.</sub>
-</div>
