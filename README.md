@@ -142,18 +142,7 @@ vynura/
 │   ├── App.tsx                  # Main application orchestrator
 │   └── main.tsx                 # React entry point
 └── tailwind.config.js           # Theme extensions, celestial palettes & glows
-```
 
-### Core Technologies
-- **Frontend**: [React 19](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
-- **Bundler & Tooling**: [Vite 8](https://vitejs.dev/) + [Oxlint](https://oxc.rs/)
-- **Styling**: [Tailwind CSS 3](https://tailwindcss.com/)
-- **Motion & Physics**: [Framer Motion 13](https://www.framer.com/motion/)
-- **Vision AI**: [`@vladmandic/face-api`](https://github.com/vladmandic/face-api)
-- **Audio Engine**: Procedural [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
-- **Backend & Auth**: [Supabase](https://supabase.com/)
-
----
 
 ## 🚀 Getting Started
 
