@@ -197,14 +197,7 @@ VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
 
 ---
 
-## 🔒 Privacy & Local-First Guarantees
 
-1. **Zero Camera Uploads**: Webcam frames are analyzed directly within your browser's memory via WebAssembly/WebGL neural networks.
-2. **Explicit Consent**: Face analysis is strictly opt-in and requires explicit user confirmation.
-3. **No Tracking Cookies**: User sessions and journal entries are stored locally or within your authenticated Supabase space.
-4. **Local Fallback**: Full functionality is available without any cloud dependencies.
-
----
 
 
 
